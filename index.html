@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d16">
+    <title>J.A.R.V.I.S. | Personal Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">J</div>
+                <div>
+                    <h1>J.A.R.V.I.S.</h1>
+                    <span>PERSONAL INTELLIGENCE SYSTEM</span>
+                </div>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                <span id="system-status">SYSTEM ONLINE</span>
+            </div>
+        </header>
+        <main>
+            <section class="core-section">
+                <div class="system-label">
+                    STARK INDUSTRIES // AI DIVISION
+                </div>
+                <div class="reactor-container">
+                    <div class="reactor-ring ring-one"></div>
+                    <div class="reactor-ring ring-two"></div>
+                    <div class="reactor-ring ring-three"></div>
+                    <div class="reactor-core" id="reactor">
+                        <span>J</span>
+                    </div>
+                </div>
+                <h2 id="greeting">Good day.</h2>
+                <p id="subtitle">
+                    All systems operational. How may I assist you?
+                </p>
+                <div class="system-information">
+                    <div>
+                        <span>INTELLIGENCE</span>
+                        <strong>INDEPENDENT CORE</strong>
+                    </div>
+                    <div>
+                        <span>MEMORY</span>
+                        <strong id="memory-status">ACTIVE</strong>
+                    </div>
+                    <div>
+                        <span>NETWORK</span>
+                        <strong>FOR SEARCH</strong>
+                    </div>
+                </div>
+            </section>
+            <section class="chat-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">COMMUNICATION INTERFACE</span>
+                        <h3>Conversation</h3>
+                    </div>
+                    <button id="clear-chat" class="text-button">
+                        CLEAR
+                    </button>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message jarvis-message">
+                        <div class="message-avatar">J</div>
+                        <div class="message-content">
+                            <span class="sender">JARVIS</span>
+                            <p>
+                                Good day. I am online and ready.
+                                My independent intelligence systems
+                                are initialised. What would you like
+                                to discuss?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="load-brain">LOAD AI BRAIN</button>
+                    <button id="enable-mic">ENABLE MICROPHONE</button>
+                    <button id="enable-location">ENABLE LOCATION</button>
+                    <button id="speech-toggle">SPEAKING: ON</button>
+                    <button id="stop-speaking">STOP</button>
+                    <p id="brain-status">AI brain not loaded</p>
+                    <p id="mic-permission-status"></p>
+                    <p id="location-permission-status"></p>
+                </div>
+                <div class="input-area">
+                    <button id="voice-button"
+                            class="voice-button"
+                            aria-label="Voice input">
+                        ◉
+                    </button>
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Talk to me..."
+                        autocomplete="off"
+                    >
+                    <button id="send-button" class="send-button">
+                        ↑
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span id="voice-status">VOICE STANDBY</span>
+                    <span>INDEPENDENT SYSTEM · V0.1</span>
+                </div>
+            </section>
+            <section class="tools-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">INTERNAL SYSTEMS</span>
+                        <h3>Intelligence modules</h3>
+                    </div>
+                </div>
+                <div class="module-grid">
+                    <div class="module-card">
+                        <span class="module-icon">◈</span>
+                        <strong>Memory</strong>
+                        <small>Persistent knowledge</small>
+                        <span class="module-state">ACTIVE</span>
+                    </div>
+                    <div class="module-card">
+                        <span class="module-icon">⌘</span>
+                        <strong>Reasoning</strong>
+                        <small>Logical processing</small>
+                        <span class="module-state">ACTIVE</span>
+                    </div>
+                    <div class="module-card">
+                        <span class="module-icon">◎</span>
+                        <strong>Learning</strong>
+                        <small>Experience database</small>
+                        <span class="module-state">ACTIVE</span>
+                    </div>
+                    <div class="module-card">
+                        <span class="module-icon">△</span>
+                        <strong>Knowledge</strong>
+                        <small>Information storage</small>
+                        <span class="module-state">ACTIVE</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <span>J.A.R.V.I.S.</span>
+            <span>DESIGNED FOR INDEPENDENT INTELLIGENCE</span>
+        </footer>
+    </div>
+    <script src="jarvis.js"></script>
+</body>
+</html>
